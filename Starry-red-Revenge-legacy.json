@@ -10,7 +10,7 @@
   "background": {
   "url": "https://raw.githubusercontent.com/digital4quarium/test-repo/b432132bdd33e1d3053ae46a44a8bacd7626b2c1/2183ce447b152d8fe2966170d9400b35.jpg",
   "blur": 0,
-  "alpha": 0.9,
+  "alpha": 0.7,
   "color": "#000000"
   },
   "semanticColors": {
@@ -51,8 +51,20 @@
     ]
   },
   "rawColors": {
-    "BRAND_500": "#D94040",
-    "PRIMARY_DARK_100": "#671010",
-    "SCROLLBAR_THUMB_DARK": "#610909"
+  "BRAND_260": "#A83232",
+  "BRAND_360": "#E85B5B",
+  "BRAND_500": "#D94040",
+  "BRAND_560": "#B82E2E",
+  "PRIMARY_100": "#F5CCCC",
+  "PRIMARY_200": "#E8A0A0",
+  "PRIMARY_300": "#D97878",
+  "PRIMARY_360": "#D65C5C",
+  "PRIMARY_400": "#C94A4A",
+  "PRIMARY_500": "#A83232",
+  "PRIMARY_600": "#671010",
+  "PRIMARY_630": "#521010",
+  "PRIMARY_660": "#3D0C0C",
+  "PRIMARY_700": "#280808",
+  "PRIMARY_800": "#140404"
   }
-}
+  }
