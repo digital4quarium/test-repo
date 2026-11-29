@@ -1,0 +1,52 @@
+{
+  "name": "Starry red",
+  "description": "A Revenge legacy theme port of the Aliucord Starry red palette.",
+  "authors": [
+    {
+      "name": "bemtevini_(vivian)"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#000000",
+      false,
+      "#000000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#080808",
+      false,
+      "#080808"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0D0D0D",
+      false,
+      "#0D0D0D"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#2B2C2E",
+      false,
+      "#2B2C2E"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#333333",
+      false,
+      "#333333"
+    ],
+    "SCROLLBAR_THUMB": [
+      "#610909",
+      false,
+      "#610909"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#546C1414",
+      false,
+      "#546C1414"
+    ]
+  },
+  "rawColors": {
+    "BRAND_500": "#D94040",
+    "PRIMARY_DARK_100": "#671010",
+    "SCROLLBAR_THUMB_DARK": "#610909"
+  }
+}
