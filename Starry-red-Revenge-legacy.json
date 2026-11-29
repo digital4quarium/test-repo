@@ -7,6 +7,11 @@
     }
   ],
   "spec": 2,
+  "background": {
+  "url": "https://raw.githubusercontent.com/USERNAME/REPOSITORY/BRANCH/background.jpg",
+  "blur": 0,
+  "alpha": 0.9,
+  "color": "#000000",
   "semanticColors": {
     "BACKGROUND_PRIMARY": [
       "#000000",
